@@ -1,0 +1,95 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #282c34; /* Darker background for a modern look */
+  color: #e0e0e0; /* Lighter text color */
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  width: 100%; /* Ensure root takes full width within its container */
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: #61dafb; /* A vibrant color for the main heading */
+}
+
+h2 {
+  font-size: 2.5em;
+  color: #98c379; /* A different vibrant color for the counter value */
+  margin-bottom: 1em;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid #61dafb; /* Border color matching the heading */
+  padding: 0.8em 1.8em; /* Larger padding for better clickability */
+  font-size: 1.2em; /* Larger font size for buttons */
+  font-weight: 600;
+  font-family: inherit;
+  background-color: #21252b; /* Darker button background */
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s, color 0.25s;
+  margin: 0 10px; /* Space between buttons */
+  color: #e0e0e0; /* Lighter text color for buttons */
+}
+button:hover {
+  border-color: #98c379; /* Hover border color */
+  background-color: #282c34; /* Darker hover background */
+  color: #61dafb; /* Hover text color */
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+p {
+  margin-top: 2em;
+  color: #abb2bf; /* A subtle color for the footer text */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
